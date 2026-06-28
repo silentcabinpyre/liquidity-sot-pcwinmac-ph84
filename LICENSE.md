@@ -1,4 +1,4 @@
-# 
+# Top liquidity sniper bot workflow for Mac OS | Lightweight liquidity sniper bot workflow for PC Windows. Featuring take-profit orders and arbitrage scanning — optimized for maximum performance on every platform.
 
 
 
